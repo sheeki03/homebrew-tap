@@ -2,27 +2,27 @@ class Tirith < Formula
   desc "Terminal security - catches homograph attacks, pipe-to-shell, ANSI injection"
   homepage "https://github.com/sheeki03/tirith"
   license "AGPL-3.0-only"
-  version "0.5.1"
+  version "0.5.3"
 
   on_macos do
     on_arm do
-      url "https://github.com/sheeki03/tirith/releases/download/v0.5.1/tirith-aarch64-apple-darwin.tar.gz"
-      sha256 "2d8dbfe0478cdcfbcf07564063c418e82c3178fad826bef785a400eec27bf12f"
+      url "https://github.com/sheeki03/tirith/releases/download/v0.5.3/tirith-aarch64-apple-darwin.tar.gz"
+      sha256 "e601d58aad83c712792ed0dfa1d314b21867436cdaffb4df8a5b7940688a26c3"
     end
     on_intel do
-      url "https://github.com/sheeki03/tirith/releases/download/v0.5.1/tirith-x86_64-apple-darwin.tar.gz"
-      sha256 "9622fb066f3ed1e678a3dea8b2b1e359dfe83890d4a13fd6d35938c3e81cf96f"
+      url "https://github.com/sheeki03/tirith/releases/download/v0.5.3/tirith-x86_64-apple-darwin.tar.gz"
+      sha256 "509cdfb55c6cca16a73be1a96de88255bbba82410b5656552c188b527797da3a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sheeki03/tirith/releases/download/v0.5.1/tirith-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ad9dc2e756bace009de2c66e888b022181ebb780956a08e693e5bce92fab8bc5"
+      url "https://github.com/sheeki03/tirith/releases/download/v0.5.3/tirith-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d09132beea94d1d084a3e41353629f50c25068e8d522289ef14a05f61f717e8c"
     end
     on_intel do
-      url "https://github.com/sheeki03/tirith/releases/download/v0.5.1/tirith-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "36c2a65786ede926d3e1f259c4c19adb49b55514aa9c897d295ffff3bffe9a4d"
+      url "https://github.com/sheeki03/tirith/releases/download/v0.5.3/tirith-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4780890465ab6231dab3954bd6b27362647909f2b3cadd66d851826d38a7c544"
     end
   end
 
