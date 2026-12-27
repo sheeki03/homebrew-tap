@@ -2,27 +2,27 @@ class Tirith < Formula
   desc "Terminal security - catches homograph attacks, pipe-to-shell, ANSI injection"
   homepage "https://github.com/sheeki03/tirith"
   license "AGPL-3.0-only"
-  version "0.5.3"
+  version "0.5.4"
 
   on_macos do
     on_arm do
-      url "https://github.com/sheeki03/tirith/releases/download/v0.5.3/tirith-aarch64-apple-darwin.tar.gz"
-      sha256 "e601d58aad83c712792ed0dfa1d314b21867436cdaffb4df8a5b7940688a26c3"
+      url "https://github.com/sheeki03/tirith/releases/download/v0.5.4/tirith-aarch64-apple-darwin.tar.gz"
+      sha256 "fbdf227a3dddda26aa5a4251e56363761676ebe1338a1efef35c279b8b69449d"
     end
     on_intel do
-      url "https://github.com/sheeki03/tirith/releases/download/v0.5.3/tirith-x86_64-apple-darwin.tar.gz"
-      sha256 "509cdfb55c6cca16a73be1a96de88255bbba82410b5656552c188b527797da3a"
+      url "https://github.com/sheeki03/tirith/releases/download/v0.5.4/tirith-x86_64-apple-darwin.tar.gz"
+      sha256 "70bd6dffbb6d463c42643ee6125fa539b790f4198c5e13af75edccf04867e999"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sheeki03/tirith/releases/download/v0.5.3/tirith-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d09132beea94d1d084a3e41353629f50c25068e8d522289ef14a05f61f717e8c"
+      url "https://github.com/sheeki03/tirith/releases/download/v0.5.4/tirith-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3b43029c3d009213f9f6985b20bcd64344c9a39c982be574e1245a4d5a353329"
     end
     on_intel do
-      url "https://github.com/sheeki03/tirith/releases/download/v0.5.3/tirith-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4780890465ab6231dab3954bd6b27362647909f2b3cadd66d851826d38a7c544"
+      url "https://github.com/sheeki03/tirith/releases/download/v0.5.4/tirith-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "78356ae13f7d41e41458e6ec4c512f214dd05b39e0e61595d55a868ec4ee8ff8"
     end
   end
 
@@ -40,15 +40,15 @@ class Tirith < Formula
 
   def caveats
     <<~EOS
-      Activate tirith by adding to your shell profile:
+      First installation: protect your terminal (zsh, bash or fish) with
+        tirith setup recommended
+      Add --dry-run to see the changes first. You can undo them later.
+      Then open a new terminal and run:
+        tirith status
 
-        zsh  (~/.zshrc):                        eval "$(tirith init)"
-        bash (~/.bashrc):                       eval "$(tirith init)"
-        fish (~/.config/fish/config.fish):      tirith init | source
-
-      Then restart your terminal or run: source ~/.zshrc
-
-      Verify: tirith doctor
+      After an upgrade: open a new terminal, then run
+        tirith doctor
+      It names the agent hooks that need a refresh.
     EOS
   end
 
