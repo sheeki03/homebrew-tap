@@ -2,27 +2,27 @@ class Tirith < Formula
   desc "Terminal security - catches homograph attacks, pipe-to-shell, ANSI injection"
   homepage "https://github.com/sheeki03/tirith"
   license "AGPL-3.0-only"
-  version "0.5.4"
+  version "0.5.5"
 
   on_macos do
     on_arm do
-      url "https://github.com/sheeki03/tirith/releases/download/v0.5.4/tirith-aarch64-apple-darwin.tar.gz"
-      sha256 "fbdf227a3dddda26aa5a4251e56363761676ebe1338a1efef35c279b8b69449d"
+      url "https://github.com/sheeki03/tirith/releases/download/v0.5.5/tirith-aarch64-apple-darwin.tar.gz"
+      sha256 "ebb72193a4f78a51ab804f455a0f4f4e08b702d5b5c3831758c6224d7be13366"
     end
     on_intel do
-      url "https://github.com/sheeki03/tirith/releases/download/v0.5.4/tirith-x86_64-apple-darwin.tar.gz"
-      sha256 "70bd6dffbb6d463c42643ee6125fa539b790f4198c5e13af75edccf04867e999"
+      url "https://github.com/sheeki03/tirith/releases/download/v0.5.5/tirith-x86_64-apple-darwin.tar.gz"
+      sha256 "363e280905434927daa4eb72d6588613920f0927e20a75a1ada3aec40890a1b7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sheeki03/tirith/releases/download/v0.5.4/tirith-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3b43029c3d009213f9f6985b20bcd64344c9a39c982be574e1245a4d5a353329"
+      url "https://github.com/sheeki03/tirith/releases/download/v0.5.5/tirith-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e7bfb2312e4b8814b572987d188bfe175e4bd40ea6abd6b7a16e793c9b8ecb7a"
     end
     on_intel do
-      url "https://github.com/sheeki03/tirith/releases/download/v0.5.4/tirith-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "78356ae13f7d41e41458e6ec4c512f214dd05b39e0e61595d55a868ec4ee8ff8"
+      url "https://github.com/sheeki03/tirith/releases/download/v0.5.5/tirith-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "66c9f98c811465d8ff9a9cf589de4bb8a5e796230e66a13756fecb697a428c38"
     end
   end
 
@@ -46,9 +46,13 @@ class Tirith < Formula
       Then open a new terminal and run:
         tirith status
 
-      After an upgrade: open a new terminal, then run
+      After an upgrade: close the open terminals, open a new one, then run
         tirith doctor
-      It names the agent hooks that need a refresh.
+      It names the agent hooks that need a refresh. If new Bash terminals
+      only warn, run:
+        tirith doctor --reset-bash-safe-mode
+      Then open another Bash terminal and check blocking with:
+        tirith doctor --verify-shell
     EOS
   end
 
